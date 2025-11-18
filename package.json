@@ -1,0 +1,18 @@
+{
+  "name": "casciigrammes",
+  "version": "1.0.0",
+  "description": "Casciigrames - Les calligrammes d'Apollinaire en mode ASCII.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}
